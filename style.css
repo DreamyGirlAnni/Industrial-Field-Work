@@ -1,0 +1,109 @@
+header{
+    background-color: rgb(173, 208, 230);
+    color:white;
+    box-sizing:border-box;
+    display:flex;
+
+ 
+    
+nav ul{
+    list-style-type: none;
+    text-align:right;
+}
+}
+
+
+#Home{
+    background-color:lavender;
+    
+
+     h2{
+        color:purple;
+        margin:10px;
+        padding: 5px;
+    }
+
+    
+}
+#Home h2{
+    color:purple;
+    margin:10px;
+    padding:5px;
+}
+
+.home-content{
+    display:flex;
+    align-items:center;
+    gap:20px;
+
+}
+button{
+    background-color:blue;
+    color:white;
+    cursor:pointer;
+}
+#About{
+    background-color:lavender;
+    
+
+    h2{
+        color:purple;
+        margin:10px;
+        padding:5px;
+    }
+}
+#Skills{
+    background-color:lavender;
+    
+    h2{
+        color:purple;
+        margin:10px;
+        padding:5px;
+    }
+}
+#Education{
+    background-color:lavender;
+    
+
+    h2{
+        color:purple;
+        margin:10px;
+        padding:5px;
+    }
+    table{
+        width:40%;
+        border-collapse:collapse;
+    }
+    th,td{
+        border:1px solid black;
+        padding:5px;
+       
+        text-align:left;
+        
+    }
+    th{
+        background-color:darksalmon;
+    }
+
+}
+#Contact{
+    background-color:lavender;
+    
+     h2{
+        color:purple;
+        margin:10px;
+        padding:5px;
+    }
+    button{
+    background-color: blue;
+    color:white;
+    cursor:pointer;
+}
+}
+footer{
+    background-color:rgb(173, 208, 230);
+    box-sizing: border-box;
+    text-align:center;
+    padding:3px;
+}
+
