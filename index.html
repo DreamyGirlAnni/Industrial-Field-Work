@@ -1,24 +1,167 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <h1 id="title">Learn DOM Manipulation</h1>
+<html>
+    <head>
+        <title>Personal Portfolio Web Page</title>
+        <script src="http://cdn.tailwindcss.com"></script>
+    </head>
+    <body>
+        <header class="bg-blue-950 text-white flex  justify-between px-6 py-4">
+            <div class="text-left mb-4">
+                <h1 class="text-5xl font-bold">Tasniya Zaman Anni</h1>
+                <p class="text-2xl">Web Developer</p>
+            </div>
+            <nav>
+                <ul class=" flex gap-10 ">
+                    <li><a href="#home" class= "text-yellow-400 underline">Home</a></li>
+                    <li><a href="#about" class="text-yellow-400 underline">About</a></li>
+                    <li><a href="#skills" class="text-yellow-400 underline">Skills</a></li>
+                    <li><a href="#educations" class="text-yellow-400 underline">Education</a></li>
+                    <li><a href="#contact" class="text-yellow-400 underline">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
 
-    <button id="btn">Show Message</button>
-    <p id="message"></p>
+        <section id="home" class="bg-sky-100 px-6 py-8">
+            <h2 class="text-3xl font-bold mb-6">Home</h2>
+            <div class="flex gap-8">
+                <div>
+                <img src="anni.png" alt="Anni" width="200" height="250" class="rounded-lg">
+                </div>
+                <div  class="text-left">
+                   <h3 class="text-3xl mb-3">Hello,I am <span class="font-bold text-[#172f52]">Tasniya Zaman Anni</span></h3>
+                     <p class="text-2xl mb-6">I am a web Developer</p>
+                    <a href="#contact" class="bg-blue-800 text-white px-6 py-3 rounded-md hover:bg-green-700">Contact Me</a>
+                </div>
+            </div>    
+        </section>
 
-    <button id="increase">+1</button>
-    <button id="increase10">+10</button>
-    <span id="count">10</span>
-    <button id="decrease">-1</button>
-    <button id="reset">Reset</button>
+        <section id="about" class="bg-green-100 px-6 py-8">
+            <h2 class="text-3xl font-bold text-green-800 mb-6">About Me</h2>
+            <p class="text-lg leading-8"> I love to create simple and useful websites. I am learning HTML and CSS. My goal is to become a professional Web Developer.</p>
+        </section>
 
-    <p id="totalClicked">Total button clicked:</p>
-    
-    <script src="./script.js"></script>
-</body>
-</html>
+        <section id="skills" class="bg-blue-50 px-6 py-6">
+        <h2 class="text-3xl font-bold text-blue-800 mb-6">Skills</h2>
+        <ul class="list-disc pl-8 text-lg">
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Git & GitHub</li>
+        </ul>
+    </section>
+
+    <section id="education" class="bg-purple-100 px-6 py-8">
+        <h2 class="text-3xl font-bold text-purple-800 mb-6">Education</h2>
+        <table class="w-auto border-collapse text-left text-base">
+            <thead class="bg-pink-100">
+
+                <tr>
+                    <th class="text-pink-500 border border-pink-500 p-3">Degree</th>
+                    <th class="text-pink-500 border border-pink-500 p-3">Institution</th>
+                    <th class="text-pink-500 border border-pink-500 p-3">Year</th>
+                    <th class="text-pink-500 border border-pink-500 p-3">Result</th>
+                </tr>
+
+                <tr>
+                    <td class="font-bold border border-pink-300 p-3">BSc in CSE</td>
+                    <td class="border border-pink-300 p-3">NUBTK</td>
+                    <td class="border border-pink-300 p-3">2926</td>
+                    <td class="border border-pink-300 p-3">3.75</td>
+                </tr>
+
+                <tr>
+                    <td class="font-bold border border-pink-300 p-3">HSC</td>
+                    <td class="border border-pink-300 p-3">BN School & College,Khulna</td>
+                    <td class="border border-pink-300 p-3">2022</td>
+                    <td class="border border-pink-300 p-3">4.50</td>
+                </tr>
+
+                <tr>
+                    <td class="font-bold border border-pink-300 p-3">SSC</td>
+                    <td class="border border-pink-300 p-3">BN School & College,Khulna</td>
+                    <td class="border border-pink-300 p-3">2020</td>
+                    <td class="border border-pink-300 p-3">4.70</td>
+                </tr>
+            </thead>
+        </table>
+        </section>
+
+        <section id="contact" class="bg-orange-50 px-6 py-8">
+             <h2 class="text-3xl font-bold text-orange-600 mb-6">Contact Me</h2>
+
+            <form class="space-y-4">
+
+        
+            <div class="flex items-center">
+                 <label class="w-24 font-bold">Name:</label>
+                <input type="text" placeholder="Enter your name" 
+                   class="border rounded-md p-2 focus:border-pink-500 focus:outline-none">
+            </div>
+
+        
+            <div class="flex items-center">
+                <label class="w-24 font-bold">Email:</label>
+                <input type="email" placeholder="Enter your email" 
+                   class="border rounded-md p-2 focus:border-pink-500 focus:outline-none">
+            </div>
+
+        
+            <div class="flex items-start">
+                <label class="w-24 font-bold mt-2">Message:</label>
+                <textarea placeholder="Write your message..." 
+                      class="border rounded-md p-2 h-24 focus:border-pink-500 focus:outline-none"></textarea>
+            </div>
+
+        
+            <div class="flex items-center">
+               <span class="w-24 font-bold">Gender:</span>
+
+               <label class="mr-4 flex items-center gap-1 cursor-pointer">
+                <input type="radio" name="gender">
+                Male
+               </label>
+
+               <label class="mr-4 flex items-center gap-1 cursor-pointer">
+                <input type="radio" name="gender">
+                Female
+               </label>
+
+               <label class="flex items-center gap-1 cursor-pointer">
+                <input type="radio" name="gender">
+                Other
+               </label>
+            </div>
+
+            <div class="flex flex-row item-center">
+                <span class="md:w-24 font-bold">Skills:</span>
+                <div class="flex gap-10">
+                    <label class="flex items-center">
+                        <input type="checkbox" name="skills" value="HTML"> HTML
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="skills" value="CSS"> CSS
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="skills" value="JavaScript"> JavaScript
+                    </label>
+                    <label class="flex items-center">
+                        <input type="checkbox" name="skills" value="React"> React
+                    </label>
+                </div>
+            </div>
+
+        
+           <div>
+            <button type="submit" class="bg-orange-600 text-white px-6 py-2 rounded-md hover:bg-green-700">
+                Submit
+            </button>
+           </div>
+
+        </form>
+    </section>
+
+    <footer class="bg-blue-950 text-white text-center px-6 py-4">
+        <p>&copy; 2024 Tasniya Zaman Anni. All rights reserved.</p>
+    </footer>
+
+    </body> 
+</html>   
